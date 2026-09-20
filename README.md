@@ -50,7 +50,7 @@ The datapack will automatically teleport you to the next available floor in the 
 
 ## 📜 License
 
-This project is licensed under the MIT License.
+This project is licensed under the Apache License.
 
 ---
 
