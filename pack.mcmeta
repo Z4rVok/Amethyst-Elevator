@@ -1,15 +1,63 @@
 {
   "pack": {
     "pack_format": 48,
-    "supported_formats": {"min_inclusive": 48, "max_inclusive": 9999},
     "description": [
-      {"text": "✨ Amethyst Elevator ✨", "color": "#d17cff"},
+      {
+        "text": "✨ Amethyst Elevator ✨",
+        "color": "#d17cff"
+      },
       "\n",
-      {"text": "Jump ↑ | Sneak ↓", "color": "#aaaaaa"},
+      {
+        "text": "Jump ↑ | Sneak ↓",
+        "color": "#aaaaaa"
+      },
       "\n\n",
-      {"text": "Effortless vertical travel with amethyst blocks.", "color": "#888888"},
+      {
+        "text": "Effortless vertical travel with amethyst blocks.",
+        "color": "#888888"
+      },
       "\n",
-      {"text": "⚡ Fast • 🛠️ No Redstone • 👥 Multiplayer Friendly", "color": "#55ff55"}
+      {
+        "text": "⚡ Fast • 🛠️ No Redstone • 👥 Multiplayer Friendly",
+        "color": "#55ff55"
+      }
+    ],
+    "supported_formats": [
+      48,
+      999
+    ],
+    "min_format": 48,
+    "max_format": 999
+  },
+  "overlays": {
+    "entries": [
+      {
+        "formats": [
+          57,
+          106
+        ],
+        "min_format": 57,
+        "max_format": 106,
+        "directory": "ov_1_21_2"
+      },
+      {
+        "formats": [
+          107,
+          120
+        ],
+        "min_format": 107,
+        "max_format": 120,
+        "directory": "ov_26_2"
+      },
+      {
+        "formats": [
+          121,
+          999
+        ],
+        "min_format": 121,
+        "max_format": 999,
+        "directory": "ov_26_3"
+      }
     ]
   }
 }
