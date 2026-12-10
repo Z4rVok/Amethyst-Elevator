@@ -68,7 +68,6 @@ The bossbar shows which floor you're on and how many floors the elevator has.
 ## 📌 Supported Versions
 
 * Minecraft **1.21+**
-* Tested on **1.21.1, 26.2 and 26.3**
 
 ---
 

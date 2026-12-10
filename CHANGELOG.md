@@ -28,6 +28,3 @@ A full rewrite. Same idea, much lighter and more reliable.
 - Delete the old zip before adding this one
 - Old scoreboards and bossbars are cleaned up automatically on the first load
 - `admin/on` and `admin/off` work as before
-
-### ✅ Tested on
-1.21.1 · 26.2 · 26.3
